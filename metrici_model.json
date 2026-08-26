@@ -1,0 +1,33 @@
+{
+  "dataset": {
+    "total_trips": 1800,
+    "drivers": 60,
+    "vehicles": 20,
+    "train_trips": 1445,
+    "test_trips": 355
+  },
+  "random_forest": {
+    "accuracy": 0.895774647887324,
+    "macro_precision": 0.905603373326378,
+    "macro_recall": 0.8879456477243125,
+    "macro_f1": 0.8955709659354061
+  },
+  "isolation_forest": {
+    "precision": 0.3157894736842105,
+    "recall": 0.4,
+    "f1": 0.35294117647058826,
+    "roc_auc": 0.9098039215686275
+  },
+  "fleet_risk_score": {
+    "weights": {
+      "driver_behavior": 0.55,
+      "anomaly": 0.25,
+      "operational_stress": 0.2
+    },
+    "bands": {
+      "Scazut": "0-35",
+      "Moderat": ">35-60",
+      "Ridicat": ">60-100"
+    }
+  }
+}
